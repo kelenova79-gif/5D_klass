@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="pageTitle">Именинники</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="month-page">
+    <header>
+        <h1 id="monthHeader">Именинники Месяца</h1>
+        <a href="index.html" class="back-button">← На главную</a>
+    </header>
+
+    <main>
+        <section id="birthdayPeople">
+            </section>
+
+        <section class="greetings-form-container">
+            <h2>Оставить поздравление</h2>
+            <form id="greetingForm">
+                <input type="text" id="senderName" placeholder="Ваше имя" required>
+                <textarea id="greetingText" placeholder="Ваше поздравление" required></textarea>
+                <button type="submit">Отправить поздравление</button>
+            </form>
+        </section>
+
+        <section class="greetings-list-container">
+            <h2>Отправленные поздравления</h2>
+            <div id="greetingsList">
+                </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        // Код для инициализации страницы месяца
+        document.addEventListener('DOMContentLoaded', () => {
+            initializeMonthPage();
+        });
+    </script>
+</body>
+</html>

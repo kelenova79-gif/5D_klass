@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная страница Именинников</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="home-page">
+    <header>
+        <h1>🎂 Календарь Именинников 🎈</h1>
+        <div class="music-controls">
+            <button id="toggleMusicButton">Включить Музыку</button>
+            <audio id="backgroundMusic" loop>
+                <source src="background.mp3" type="audio/mpeg">
+                Ваш браузер не поддерживает элемент audio.
+            </audio>
+        </div>
+    </header>
+
+    <main class="month-grid">
+        </main>
+
+    <script src="script.js"></script>
+    <script>
+        // Код для инициализации главной страницы
+        document.addEventListener('DOMContentLoaded', () => {
+            initializeHomePage();
+        });
+    </script>
+</body>
+</html>
